@@ -243,8 +243,6 @@ background-color: #F95555;
 #footer {
    background-color: #001931;
     height:348px;
-margin-bottom: 120px;
-
 }
 #footer .footer-content{
      padding:120px 120px 30px 120px;
@@ -258,7 +256,6 @@ margin-bottom: 120px;
     line-height: 24px;
     text-align: center;
     margin-top: 80px;
-   
 }
 #footer .footer-content .list{
     list-style: none;
